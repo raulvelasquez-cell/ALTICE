@@ -1,0 +1,670 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>FONYOU | Oportunidades B2B para ALTICE RD</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+  <script src="https://unpkg.com/lucide@latest"></script>
+  <style>
+    :root {
+      --bg: #f5f7fb;
+      --panel: rgba(255, 255, 255, 0.82);
+      --panel-strong: #ffffff;
+      --ink: #172033;
+      --muted: #667085;
+      --line: rgba(23, 32, 51, 0.1);
+      --blue: #2f6fec;
+      --cyan: #2bb3c0;
+      --green: #43b97f;
+      --orange: #f59f43;
+      --red: #ef6868;
+      --violet: #7467f0;
+      --shadow: 0 24px 80px rgba(34, 49, 84, 0.12);
+      --radius: 28px;
+    }
+
+    * { box-sizing: border-box; }
+    html { scroll-behavior: smooth; }
+    body {
+      margin: 0;
+      font-family: Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
+      color: var(--ink);
+      background:
+        radial-gradient(circle at 14% 4%, rgba(47, 111, 236, 0.12), transparent 30%),
+        radial-gradient(circle at 86% 12%, rgba(43, 179, 192, 0.12), transparent 28%),
+        linear-gradient(180deg, #fbfcff 0%, var(--bg) 42%, #eef3f8 100%);
+    }
+
+    a { color: inherit; }
+    .shell { width: min(1180px, calc(100% - 40px)); margin: 0 auto; }
+
+    .nav {
+      position: sticky;
+      top: 14px;
+      z-index: 10;
+      margin: 14px auto 0;
+      width: min(1180px, calc(100% - 40px));
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      gap: 18px;
+      padding: 12px 16px;
+      border: 1px solid rgba(255, 255, 255, 0.7);
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.72);
+      backdrop-filter: blur(22px);
+      box-shadow: 0 14px 50px rgba(44, 62, 100, 0.09);
+    }
+
+    .brand { display: flex; align-items: center; gap: 10px; font-weight: 800; }
+    .brand-mark {
+      width: 34px; height: 34px; border-radius: 50%;
+      display: grid; place-items: center; color: #fff;
+      background: linear-gradient(135deg, var(--blue), var(--cyan));
+    }
+    .nav-links { display: flex; gap: 8px; flex-wrap: wrap; justify-content: flex-end; }
+    .nav-links a {
+      text-decoration: none;
+      color: #465164;
+      padding: 9px 12px;
+      border-radius: 999px;
+      font-size: 13px;
+      font-weight: 650;
+    }
+    .nav-links a:hover { background: #eef4ff; color: var(--blue); }
+
+    .hero {
+      min-height: 88vh;
+      display: grid;
+      align-items: center;
+      padding: 70px 0 34px;
+    }
+    .hero-grid {
+      display: grid;
+      grid-template-columns: 1.02fr 0.98fr;
+      gap: 34px;
+      align-items: center;
+    }
+    .eyebrow {
+      display: inline-flex;
+      gap: 9px;
+      align-items: center;
+      padding: 8px 12px;
+      border: 1px solid var(--line);
+      border-radius: 999px;
+      background: rgba(255,255,255,0.76);
+      color: #43526a;
+      font-weight: 700;
+      font-size: 13px;
+    }
+    h1 {
+      margin: 22px 0 18px;
+      font-size: clamp(42px, 7vw, 86px);
+      line-height: 0.96;
+      letter-spacing: 0;
+    }
+    .lead {
+      max-width: 680px;
+      color: #475467;
+      font-size: clamp(18px, 2vw, 23px);
+      line-height: 1.48;
+    }
+    .hero-actions { display: flex; gap: 12px; flex-wrap: wrap; margin-top: 28px; }
+    .btn {
+      display: inline-flex; align-items: center; gap: 10px;
+      padding: 13px 17px; border-radius: 999px;
+      text-decoration: none; font-weight: 800; border: 1px solid var(--line);
+      background: var(--panel-strong);
+      transition: transform 0.25s ease, box-shadow 0.25s ease;
+    }
+    .btn.primary { background: #172033; color: #fff; border-color: #172033; }
+    .btn:hover { transform: translateY(-2px); box-shadow: 0 16px 38px rgba(23,32,51,0.14); }
+
+    .hero-panel {
+      padding: 22px;
+      border: 1px solid rgba(255,255,255,0.78);
+      border-radius: var(--radius);
+      background: var(--panel);
+      box-shadow: var(--shadow);
+      backdrop-filter: blur(22px);
+    }
+    .market-card {
+      padding: 22px;
+      border-radius: 22px;
+      background: #fff;
+      border: 1px solid var(--line);
+      margin-bottom: 14px;
+    }
+    .market-top { display: flex; justify-content: space-between; gap: 12px; align-items: flex-start; }
+    .metric-xl { font-size: clamp(38px, 5vw, 58px); line-height: 1; font-weight: 850; }
+    .muted { color: var(--muted); }
+    .mini-grid { display: grid; grid-template-columns: repeat(3, 1fr); gap: 12px; margin-top: 14px; }
+    .mini {
+      padding: 14px;
+      border-radius: 18px;
+      background: #f6f8fb;
+      border: 1px solid rgba(23,32,51,0.07);
+    }
+    .mini b { display: block; font-size: 22px; margin-bottom: 4px; }
+
+    section { padding: 70px 0; }
+    .section-head { display: flex; justify-content: space-between; gap: 22px; align-items: end; margin-bottom: 24px; }
+    .section-head h2 { margin: 0; font-size: clamp(30px, 4vw, 52px); letter-spacing: 0; line-height: 1.03; }
+    .section-head p { max-width: 520px; margin: 0; color: var(--muted); line-height: 1.55; }
+
+    .grid-3 { display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px; }
+    .grid-2 { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
+    .card {
+      border: 1px solid rgba(255,255,255,0.8);
+      border-radius: var(--radius);
+      background: var(--panel);
+      box-shadow: 0 18px 70px rgba(34,49,84,0.08);
+      backdrop-filter: blur(18px);
+      padding: 22px;
+      transition: transform 0.3s ease, box-shadow 0.3s ease;
+    }
+    .card:hover { transform: translateY(-4px); box-shadow: var(--shadow); }
+    .icon {
+      width: 42px; height: 42px; border-radius: 14px;
+      display: grid; place-items: center;
+      color: #fff; background: linear-gradient(135deg, var(--blue), var(--cyan));
+      margin-bottom: 14px;
+    }
+    .icon.green { background: linear-gradient(135deg, var(--green), #74d99f); }
+    .icon.orange { background: linear-gradient(135deg, var(--orange), #f2c66d); }
+    .icon.violet { background: linear-gradient(135deg, var(--violet), #9c90ff); }
+    .icon.red { background: linear-gradient(135deg, var(--red), #ff9999); }
+    .card h3 { margin: 0 0 8px; font-size: 22px; }
+    .card p, .card li { color: var(--muted); line-height: 1.55; }
+    .card ul { padding-left: 18px; margin: 12px 0 0; }
+
+    .chart-box { min-height: 360px; position: relative; }
+    canvas { width: 100% !important; max-height: 360px; }
+
+    .table-wrap {
+      overflow-x: auto;
+      border: 1px solid rgba(255,255,255,0.9);
+      border-radius: var(--radius);
+      box-shadow: var(--shadow);
+      background: rgba(255,255,255,0.86);
+    }
+    table { width: 100%; border-collapse: collapse; min-width: 980px; }
+    th, td { padding: 16px; text-align: left; vertical-align: top; border-bottom: 1px solid var(--line); }
+    th { background: #f7f9fd; color: #344054; font-size: 13px; text-transform: uppercase; letter-spacing: 0.04em; }
+    td { color: #475467; line-height: 1.48; }
+    td:first-child, th:first-child { color: var(--ink); font-weight: 800; }
+    tr:last-child td { border-bottom: 0; }
+
+    .score-row { display: grid; gap: 12px; }
+    .score {
+      display: grid;
+      grid-template-columns: 180px 1fr 48px;
+      gap: 12px;
+      align-items: center;
+    }
+    .bar { height: 11px; border-radius: 99px; background: #e9eef5; overflow: hidden; }
+    .fill { height: 100%; border-radius: 99px; background: linear-gradient(90deg, var(--blue), var(--cyan)); width: var(--w); }
+    .score span { color: #667085; font-weight: 700; }
+
+    .proposal {
+      display: grid;
+      grid-template-columns: 64px 1fr;
+      gap: 16px;
+      align-items: start;
+      padding: 22px 0;
+      border-bottom: 1px solid var(--line);
+    }
+    .proposal:last-child { border-bottom: 0; }
+    .rank {
+      width: 52px; height: 52px; border-radius: 18px;
+      display: grid; place-items: center;
+      background: #172033; color: #fff; font-weight: 850;
+    }
+    .proposal h3 { margin: 0 0 8px; }
+    .quote {
+      margin: 12px 0 0;
+      padding: 14px 16px;
+      background: #f6f8fb;
+      border-left: 4px solid var(--blue);
+      border-radius: 12px;
+      color: #475467;
+      line-height: 1.55;
+    }
+
+    .source-list { display: grid; gap: 10px; color: var(--muted); font-size: 14px; }
+    .source-list a { color: var(--blue); font-weight: 700; text-decoration: none; }
+    .badge {
+      display: inline-flex; align-items: center; gap: 7px;
+      padding: 7px 10px; border-radius: 999px;
+      background: #edf6ff; color: #2456b3; font-weight: 800; font-size: 12px;
+    }
+
+    footer { padding: 42px 0 60px; color: var(--muted); }
+
+    @media (max-width: 900px) {
+      .hero-grid, .grid-3, .grid-2 { grid-template-columns: 1fr; }
+      .section-head { display: block; }
+      .section-head p { margin-top: 12px; }
+      .nav { align-items: flex-start; border-radius: 24px; }
+      .nav-links { display: none; }
+      .mini-grid { grid-template-columns: 1fr; }
+      .score { grid-template-columns: 1fr; }
+    }
+  </style>
+</head>
+<body>
+  <nav class="nav">
+    <div class="brand"><span class="brand-mark"><i data-lucide="radio-tower"></i></span> FONYOU x ALTICE RD</div>
+    <div class="nav-links">
+      <a href="#mercado">Mercado</a>
+      <a href="#comparativo">Comparativo</a>
+      <a href="#experiencia">Experiencia</a>
+      <a href="#portafolio">Portafolio</a>
+      <a href="#propuestas">Propuestas</a>
+    </div>
+  </nav>
+
+  <main>
+    <header class="hero shell">
+      <div class="hero-grid">
+        <div>
+          <span class="eyebrow"><i data-lucide="sparkles"></i> Inteligencia comercial B2B para operador</span>
+          <h1>Mapa de oportunidades para venderle a ALTICE RD.</h1>
+          <p class="lead">Comparativo estratégico de Claro RD, ALTICE RD y Viva RD, enriquecido con las capacidades que FONYOU ya opera para Claro Colombia: recargas, paquetes, adelantos, pagos PCI, scoring, OTTs, canales premium, automatización y experiencia digital.</p>
+          <div class="hero-actions">
+            <a class="btn primary" href="#propuestas"><i data-lucide="target"></i> Ver propuestas</a>
+            <a class="btn" href="#comparativo"><i data-lucide="bar-chart-3"></i> Ver comparativo</a>
+          </div>
+        </div>
+        <div class="hero-panel">
+          <div class="market-card">
+            <div class="market-top">
+              <div>
+                <div class="muted">Líneas móviles RD activas, dic. 2024</div>
+                <div class="metric-xl">11.94M</div>
+              </div>
+              <span class="badge"><i data-lucide="signal"></i> 76% prepago</span>
+            </div>
+            <div class="mini-grid">
+              <div class="mini"><b>8.19M</b><span class="muted">Prepago</span></div>
+              <div class="mini"><b>3.75M</b><span class="muted">Postpago aprox.</span></div>
+              <div class="mini"><b>Alta</b><span class="muted">recurrencia transaccional</span></div>
+            </div>
+          </div>
+          <div class="chart-box"><canvas id="marketSplit"></canvas></div>
+        </div>
+      </div>
+    </header>
+
+    <section id="mercado" class="shell">
+      <div class="section-head">
+        <h2>Mercado RD: prepago manda.</h2>
+        <p>La oportunidad de FONYOU debe anclarse en monetización prepago, pagos digitales y journeys recurrentes. La base prepago dominicana es suficientemente grande para adelantos, paqueticos, recargas con tarjeta tokenizada y campañas por comportamiento.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card">
+          <div class="icon"><i data-lucide="users"></i></div>
+          <h3>Claro RD</h3>
+          <p>Referencia pública: 6.7M líneas móviles. Es el benchmark local más fuerte en escala y capacidades visibles como Mi Claro, recargas, paquetes y adelantos.</p>
+        </div>
+        <div class="card">
+          <div class="icon green"><i data-lucide="smartphone"></i></div>
+          <h3>ALTICE RD</h3>
+          <p>Estimación residual de mercado móvil: cerca de 4.85M líneas, calculada desde total RD menos Claro y Viva. Debe validarse con fuente oficial antes de usar en propuesta formal.</p>
+        </div>
+        <div class="card">
+          <div class="icon orange"><i data-lucide="radio"></i></div>
+          <h3>Viva RD</h3>
+          <p>Referencia pública: 397k líneas. Sirve como tercer actor para identificar mínimos competitivos en app, recargas, paquetes y pagos.</p>
+        </div>
+      </div>
+      <div class="grid-2" style="margin-top:16px">
+        <div class="card chart-box"><canvas id="operatorUsers"></canvas></div>
+        <div class="card chart-box"><canvas id="prepaidPostpaid"></canvas></div>
+      </div>
+    </section>
+
+    <section id="comparativo" class="shell">
+      <div class="section-head">
+        <h2>Comparativo estratégico.</h2>
+        <p>La lectura no es puramente funcional. Es un mapa para decidir dónde FONYOU puede vender mejora, implementación o aceleración comercial.</p>
+      </div>
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr>
+              <th>Capacidad</th>
+              <th>Claro RD</th>
+              <th>ALTICE RD</th>
+              <th>Viva RD</th>
+              <th>Oportunidad FONYOU</th>
+            </tr>
+          </thead>
+          <tbody>
+            <tr>
+              <td>App autoservicio</td>
+              <td>Mi Claro robusta: pagos, recargas, paquetes, averías, roaming y acuerdos de pago.</td>
+              <td>Mi Altice amplia, pero con rating público bajo y quejas de login, biometría, contraseña y visualización de consumo.</td>
+              <td>App Viva con recargas y paquetes; reseñas públicas mencionan fricciones con tarjetas.</td>
+              <td>Mejorar journeys críticos, login, recargas, pagos, UX transaccional y recuperación de sesión.</td>
+            </tr>
+            <tr>
+              <td>Recargas online</td>
+              <td>Desde Mi Claro y web.</td>
+              <td>Portal recargas.altice.com.do y App Mi Altice.</td>
+              <td>Portal y app.</td>
+              <td>Portal PCI, tokenización, one-click payment, pagos recurrentes y medios locales.</td>
+            </tr>
+            <tr>
+              <td>Paquetes prepago</td>
+              <td>Paquetes y adelanta paquetes.</td>
+              <td>Paqueticos y Paquetico Express recurrente descontado del balance.</td>
+              <td>Paquetes móviles visibles.</td>
+              <td>Motor de campañas, personalización, bundles dinámicos y recomendación por comportamiento.</td>
+            </tr>
+            <tr>
+              <td>Adelantos / préstamos</td>
+              <td>Préstamo Claro y Adelanta Paquetes con elegibilidad por antigüedad, balance, recarga promedio y deuda.</td>
+              <td>No se encontró oferta pública tan madura o visible como Claro.</td>
+              <td>Hay referencias a montos prestados descontados de próxima recarga.</td>
+              <td>Gran oportunidad: adelanto de saldo, data, minutos y paqueticos con scoring.</td>
+            </tr>
+            <tr>
+              <td>Scoring prepago</td>
+              <td>Visible por reglas comerciales de elegibilidad.</td>
+              <td>No visible públicamente con el mismo nivel de producto.</td>
+              <td>Parcial.</td>
+              <td>Scoring, eligibility engine, cobranza en próxima recarga, risk controls y reporting.</td>
+            </tr>
+            <tr>
+              <td>Medios de pago</td>
+              <td>Mi Claro, Botón Popular y pagos digitales.</td>
+              <td>App, web, IVR, banca en línea, oficinas, dealers, estafetas bancarias, T-Pago, Paga Todo, VIA, Mi Punto, débito directo y Botón de Pago Popular.</td>
+              <td>Banco Popular, T-Pago y tarjeta recurrente.</td>
+              <td>Orquestador de pagos, tokenización, antifraude, conciliación y recuperación de pagos fallidos.</td>
+            </tr>
+            <tr>
+              <td>OTT / entretenimiento</td>
+              <td>Claro Video, Claro Música, Prime Video y packs con Netflix, YouTube, Apple y Amazon.</td>
+              <td>Altice Play, Altice Music, HBO Max, Universal+, NBA League Pass y canales premium.</td>
+              <td>Menor visibilidad pública.</td>
+              <td>Portal de upselling OTT, carrier billing, cargo a factura, lifecycle y campañas.</td>
+            </tr>
+            <tr>
+              <td>Hogar / fallas</td>
+              <td>Mi Claro permite reportar averías.</td>
+              <td>Hogar, fibra, TV y tripleplay; oportunidad para automatización proactiva.</td>
+              <td>Menor foco visible.</td>
+              <td>Notificaciones proactivas por fallas, IVR/SMS/RCS/push, compensaciones y reducción de llamadas.</td>
+            </tr>
+          </tbody>
+        </table>
+      </div>
+    </section>
+
+    <section id="experiencia" class="shell">
+      <div class="section-head">
+        <h2>Experiencia de usuario.</h2>
+        <p>ALTICE ya tiene canales digitales, pero el valor está en eliminar fricción donde el usuario intenta comprar, pagar, activar, adelantar o resolver un problema.</p>
+      </div>
+      <div class="grid-2">
+        <div class="card">
+          <div class="icon red"><i data-lucide="activity"></i></div>
+          <h3>Indicadores UX críticos</h3>
+          <div class="score-row">
+            <div class="score"><span>App Mi Altice</span><div class="bar"><div class="fill" style="--w:60%"></div></div><b>3.0</b></div>
+            <div class="score"><span>Descargas</span><div class="bar"><div class="fill" style="--w:82%"></div></div><b>1M+</b></div>
+            <div class="score"><span>Opiniones</span><div class="bar"><div class="fill" style="--w:55%"></div></div><b>7.47k</b></div>
+            <div class="score"><span>Fricción reportada</span><div class="bar"><div class="fill" style="--w:75%"></div></div><b>Alta</b></div>
+          </div>
+        </div>
+        <div class="card">
+          <div class="icon"><i data-lucide="mouse-pointer-click"></i></div>
+          <h3>Journeys donde FONYOU puede impactar</h3>
+          <ul>
+            <li>Compra de recargas y paqueticos con tarjeta nueva o guardada.</li>
+            <li>Login, recuperación de acceso, biometría y continuidad de sesión.</li>
+            <li>Pago de factura, pago automático y reintento inteligente.</li>
+            <li>Activación de canales premium y OTTs con cargo a factura.</li>
+            <li>Reportes de averías, notificaciones y compensación proactiva.</li>
+            <li>Campañas SMS, RCS, push, IVR y portal web para recompra.</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section id="portafolio" class="shell">
+      <div class="section-head">
+        <h2>Capacidades de portafolio.</h2>
+        <p>FONYOU puede entrar como acelerador sobre BSS/charging, pagos, canales digitales, scoring, SMSC/SMPP, IVR/SAT, RCS y automatización.</p>
+      </div>
+      <div class="grid-3">
+        <div class="card"><div class="icon"><i data-lucide="credit-card"></i></div><h3>Pagos PCI</h3><p>Recargas, paquetes, postpago y hogar con tarjeta nueva, tarjeta tokenizada, pagos recurrentes, conciliación, antifraude y recuperación de pagos fallidos.</p></div>
+        <div class="card"><div class="icon green"><i data-lucide="badge-dollar-sign"></i></div><h3>Adelantos</h3><p>Adelanto de saldo, data, minutos o paquetes con scoring, reglas de elegibilidad, provisión, cobro en próxima recarga y control de deuda.</p></div>
+        <div class="card"><div class="icon orange"><i data-lucide="package-plus"></i></div><h3>Paqueticos</h3><p>Aprovisionamiento de paquetes, bundles dinámicos, ofertas por segmento, campañas recurrentes y motores de recomendación.</p></div>
+        <div class="card"><div class="icon violet"><i data-lucide="film"></i></div><h3>OTT y premium</h3><p>Portal para Disney, Netflix, HBO/Max, Universal+, NBA League Pass y canales premium con pago mensual a factura o saldo.</p></div>
+        <div class="card"><div class="icon red"><i data-lucide="bell-ring"></i></div><h3>Automatización hogar</h3><p>Notificaciones ante fallas de internet local, comunicación proactiva, ETA, compensación, reducción de llamadas al call center y mejora de NPS.</p></div>
+        <div class="card"><div class="icon"><i data-lucide="message-square-more"></i></div><h3>Canales</h3><p>SMPP, SMS, SAT IVR, RCS de Google, push, portales web y journeys omnicanal para ventas, cobranza, soporte y recompra.</p></div>
+      </div>
+      <div class="card chart-box" style="margin-top:16px"><canvas id="opportunityRadar"></canvas></div>
+    </section>
+
+    <section id="propuestas" class="shell">
+      <div class="section-head">
+        <h2>Propuestas para llegarle a ALTICE.</h2>
+        <p>La narrativa debe ser: FONYOU no reemplaza Mi Altice; acelera ingresos digitales, reduce fricción, habilita adelantos inteligentes y robusteces pagos con experiencia PCI probada.</p>
+      </div>
+      <div class="card">
+        <div class="proposal">
+          <div class="rank">1</div>
+          <div>
+            <h3>Motor de adelantos prepago con scoring</h3>
+            <p class="muted">Adelanto de saldo, data, minutos o paqueticos con scoring dinámico, eligibility engine, provisión y cobro en próxima recarga.</p>
+            <p class="quote">“ALTICE ya tiene una base prepago masiva y transaccional. FONYOU puede monetizar momentos de insuficiencia de saldo con un motor probado de scoring, elegibilidad, provisión y cobranza.”</p>
+          </div>
+        </div>
+        <div class="proposal">
+          <div class="rank">2</div>
+          <div>
+            <h3>Portal PCI de recargas y paquetes</h3>
+            <p class="muted">Portal y módulos para app con tarjeta nueva, tarjeta tokenizada, one-click checkout, pagos recurrentes y medios locales.</p>
+            <p class="quote">“Reducimos fricción de compra, aumentamos recurrencia y convertimos recargas ocasionales en hábitos digitales.”</p>
+          </div>
+        </div>
+        <div class="proposal">
+          <div class="rank">3</div>
+          <div>
+            <h3>Orquestador de pagos RD</h3>
+            <p class="muted">Integración de tarjetas, Botón Popular, T-Pago, banca, pagos automáticos, conciliación, antifraude y fallback de medios.</p>
+            <p class="quote">“No se trata solo de aceptar pagos; se trata de maximizar aprobación, reducir abandono y controlar fraude.”</p>
+          </div>
+        </div>
+        <div class="proposal">
+          <div class="rank">4</div>
+          <div>
+            <h3>Upselling digital postpago y hogar</h3>
+            <p class="muted">Portal para upgrades de plan, paquetes, roaming, canales premium, OTTs y add-ons con campañas por segmento.</p>
+            <p class="quote">“ALTICE ya tiene oferta, pero FONYOU puede ayudar a venderla mejor, al usuario correcto, en el momento correcto.”</p>
+          </div>
+        </div>
+        <div class="proposal">
+          <div class="rank">5</div>
+          <div>
+            <h3>OTT billing y carrier billing</h3>
+            <p class="muted">Activación, cobro a factura o saldo, suspensión, downgrade, recompra, bundles y lifecycle completo de entretenimiento.</p>
+            <p class="quote">“Conviértanse en agregador de entretenimiento, no solo proveedor de conectividad.”</p>
+          </div>
+        </div>
+        <div class="proposal">
+          <div class="rank">6</div>
+          <div>
+            <h3>Automatización proactiva de fallas hogar</h3>
+            <p class="muted">SMS, RCS, WhatsApp, IVR o push ante fallas locales de internet/TV, con ETA y compensaciones automáticas.</p>
+            <p class="quote">“Menos llamadas al call center, mejor percepción de servicio y compensaciones automáticas segmentadas.”</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="shell">
+      <div class="section-head">
+        <h2>Fuentes y notas.</h2>
+        <p>Los datos de usuarios deben validarse con INDOTEL o reportes corporativos antes de anexarlos a una oferta formal. En esta página se usan como base de análisis comercial preliminar.</p>
+      </div>
+      <div class="card source-list">
+        <div><a href="https://www.altice.com.do/personal/servicios/mi-altice-app">ALTICE RD - App Mi Altice</a>: autogestión, pagos, tarjetas, paqueticos, canales premium, roaming y ofertas.</div>
+        <div><a href="https://www.altice.com.do/personal/soporte-y-ayuda/pagos-y-facturas">ALTICE RD - Pagos y facturas</a>: app, web, IVR, banca, oficinas, T-Pago, Paga Todo, VIA, Mi Punto, débito directo y Botón Popular.</div>
+        <div><a href="https://recargas.altice.com.do/">ALTICE RD - Portal de recargas</a>: compra digital de recargas.</div>
+        <div><a href="https://www.altice.com.do/personal/movil/planes/prepago">ALTICE RD - Prepago</a>: SIM, portabilidad, bonos, data, minutos, 5G y sin permanencia.</div>
+        <div><a href="https://www-cms.altice.com.do/uploads/tutorial_paquetico_express_cf5954719a.pdf">ALTICE RD - Paquetico Express</a>: compra recurrente descontada del balance de recarga.</div>
+        <div><a href="https://www.altice.com.do/sites/default/files/media/faq_servicio_altice_play_nov_2019.pdf">ALTICE RD - Altice Play</a>: entretenimiento para hogar, postpago y prepago.</div>
+        <div><a href="https://altice.com.do/personal/servicios/altice-music">ALTICE RD - Altice Music</a>: membresías y paqueticos sin consumir data.</div>
+        <div><a href="https://www.claro.com.do/personas/servicios/servicios-moviles/prepago/recargas/adelanta-paquetes/">Claro RD - Adelanta Paquetes</a>: referencia de adelantos con criterios de elegibilidad.</div>
+        <div><a href="https://acento.com.do/actualidad/asi-puedes-validar-tu-linea-prepago-para-evitar-la-suspension-9554533.html">Acento / INDOTEL</a>: 11.94M líneas móviles activas y 8.19M prepago a diciembre 2024.</div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="shell">
+    FONYOU | Documento exploratorio para estrategia comercial B2B con ALTICE República Dominicana.
+  </footer>
+
+  <script>
+    lucide.createIcons();
+
+    const palette = {
+      blue: '#2f6fec',
+      cyan: '#2bb3c0',
+      green: '#43b97f',
+      orange: '#f59f43',
+      red: '#ef6868',
+      violet: '#7467f0',
+      ink: '#172033',
+      muted: '#667085'
+    };
+
+    Chart.defaults.font.family = 'Inter, sans-serif';
+    Chart.defaults.color = palette.muted;
+    Chart.defaults.plugins.legend.labels.usePointStyle = true;
+    Chart.defaults.plugins.tooltip.backgroundColor = 'rgba(23,32,51,0.92)';
+    Chart.defaults.plugins.tooltip.padding = 12;
+    Chart.defaults.plugins.tooltip.cornerRadius = 12;
+
+    new Chart(document.getElementById('marketSplit'), {
+      type: 'doughnut',
+      data: {
+        labels: ['Prepago', 'Postpago aprox.'],
+        datasets: [{
+          data: [8.194, 3.75],
+          backgroundColor: [palette.blue, palette.cyan],
+          borderWidth: 0,
+          hoverOffset: 8
+        }]
+      },
+      options: {
+        maintainAspectRatio: false,
+        cutout: '68%',
+        plugins: {
+          legend: { position: 'bottom' },
+          title: { display: true, text: 'Composición móvil RD por tipo de línea' }
+        }
+      }
+    });
+
+    new Chart(document.getElementById('operatorUsers'), {
+      type: 'bar',
+      data: {
+        labels: ['Claro RD', 'ALTICE RD estimado', 'Viva RD'],
+        datasets: [{
+          label: 'Líneas móviles, millones',
+          data: [6.7, 4.85, 0.397],
+          backgroundColor: [palette.blue, palette.green, palette.orange],
+          borderRadius: 16,
+          maxBarThickness: 70
+        }]
+      },
+      options: {
+        maintainAspectRatio: false,
+        plugins: {
+          legend: { display: false },
+          title: { display: true, text: 'Usuarios móviles comparados' }
+        },
+        scales: {
+          y: { beginAtZero: true, grid: { color: 'rgba(23,32,51,0.08)' } },
+          x: { grid: { display: false } }
+        }
+      }
+    });
+
+    new Chart(document.getElementById('prepaidPostpaid'), {
+      type: 'line',
+      data: {
+        labels: ['Prepago', 'Postpago'],
+        datasets: [{
+          label: 'Líneas móviles RD, millones',
+          data: [8.194, 3.75],
+          borderColor: palette.violet,
+          backgroundColor: 'rgba(116,103,240,0.16)',
+          fill: true,
+          tension: 0.38,
+          pointRadius: 6,
+          pointHoverRadius: 8
+        }]
+      },
+      options: {
+        maintainAspectRatio: false,
+        plugins: {
+          legend: { display: false },
+          title: { display: true, text: 'Peso relativo de prepago vs postpago' }
+        },
+        scales: {
+          y: { beginAtZero: true, grid: { color: 'rgba(23,32,51,0.08)' } },
+          x: { grid: { display: false } }
+        }
+      }
+    });
+
+    new Chart(document.getElementById('opportunityRadar'), {
+      type: 'radar',
+      data: {
+        labels: ['Pagos PCI', 'Adelantos', 'OTT billing', 'UX App', 'Automatización hogar', 'Campañas omnicanal'],
+        datasets: [
+          {
+            label: 'Necesidad probable ALTICE',
+            data: [8, 9, 7, 8, 7, 8],
+            borderColor: palette.blue,
+            backgroundColor: 'rgba(47,111,236,0.16)',
+            pointBackgroundColor: palette.blue
+          },
+          {
+            label: 'Fit FONYOU',
+            data: [10, 10, 9, 8, 9, 9],
+            borderColor: palette.green,
+            backgroundColor: 'rgba(67,185,127,0.14)',
+            pointBackgroundColor: palette.green
+          }
+        ]
+      },
+      options: {
+        maintainAspectRatio: false,
+        plugins: {
+          title: { display: true, text: 'Fit comercial: necesidades ALTICE vs capacidades FONYOU' }
+        },
+        scales: {
+          r: {
+            suggestedMin: 0,
+            suggestedMax: 10,
+            grid: { color: 'rgba(23,32,51,0.08)' },
+            angleLines: { color: 'rgba(23,32,51,0.08)' },
+            pointLabels: { color: palette.ink, font: { weight: 700 } }
+          }
+        }
+      }
+    });
+  </script>
+</body>
+</html>
