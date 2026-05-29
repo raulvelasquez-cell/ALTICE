@@ -326,6 +326,31 @@
         <div class="card chart-box"><canvas id="operatorUsers"></canvas></div>
         <div class="card chart-box"><canvas id="prepaidPostpaid"></canvas></div>
       </div>
+      <div class="section-head" style="margin-top:42px">
+        <h2>Crecimiento reciente.</h2>
+        <p>Serie tomada de los archivos de data cruda de INDOTEL T4 2022, T4 2023 y T4 2024. En móvil se suman líneas residenciales masculinas, residenciales femeninas y no residenciales a diciembre. En hogar se usa internet fijo residencial de banda ancha.</p>
+      </div>
+      <div class="grid-2">
+        <div class="card chart-box"><canvas id="mobileGrowth"></canvas></div>
+        <div class="card chart-box"><canvas id="homeGrowth"></canvas></div>
+      </div>
+      <div class="grid-3" style="margin-top:16px">
+        <div class="card">
+          <div class="icon"><i data-lucide="trending-up"></i></div>
+          <h3>Claro móvil</h3>
+          <p>Sube de 6.30M líneas móviles en 2022 a 6.77M en 2024, un crecimiento aproximado de 7.4% en dos años.</p>
+        </div>
+        <div class="card">
+          <div class="icon green"><i data-lucide="line-chart"></i></div>
+          <h3>ALTICE móvil</h3>
+          <p>Sube de 3.38M líneas móviles en 2022 a 3.63M en 2024, un crecimiento aproximado de 7.6% en dos años.</p>
+        </div>
+        <div class="card">
+          <div class="icon orange"><i data-lucide="home"></i></div>
+          <h3>Hogar</h3>
+          <p>Claro crece de 579k a 647k suscripciones residenciales de internet fijo. ALTICE pasa de 240k a 273k en 2023 y baja a 222k en 2024; conviene validar si hubo reclasificación, migración tecnológica o depuración.</p>
+        </div>
+      </div>
     </section>
 
     <section id="comparativo" class="shell">
@@ -525,6 +550,7 @@
         <div><a href="https://altice.com.do/personal/servicios/altice-music">ALTICE RD - Altice Music</a>: membresías y paqueticos sin consumir data.</div>
         <div><a href="https://www.claro.com.do/personas/servicios/servicios-moviles/prepago/recargas/adelanta-paquetes/">Claro RD - Adelanta Paquetes</a>: referencia de adelantos con criterios de elegibilidad.</div>
         <div><a href="https://acento.com.do/actualidad/asi-puedes-validar-tu-linea-prepago-para-evitar-la-suspension-9554533.html">Acento / INDOTEL</a>: 11.94M líneas móviles activas y 8.19M prepago a diciembre 2024.</div>
+        <div><a href="https://indotel.gob.do/transparencia/documentos/reporte-trimestral-octubre-diciembre-2024/">INDOTEL T4 2024</a>, <a href="https://indotel.gob.do/transparencia/documentos/reporte-trimestral-octubre-diciembre-2023/">INDOTEL T4 2023</a> e INDOTEL T4 2022: data cruda usada para líneas móviles por prestadora e internet fijo residencial de banda ancha.</div>
       </div>
     </section>
   </main>
@@ -623,6 +649,80 @@
         },
         scales: {
           y: { beginAtZero: true, grid: { color: 'rgba(23,32,51,0.08)' } },
+          x: { grid: { display: false } }
+        }
+      }
+    });
+
+    new Chart(document.getElementById('mobileGrowth'), {
+      type: 'line',
+      data: {
+        labels: ['2022', '2023', '2024'],
+        datasets: [
+          {
+            label: 'Claro RD',
+            data: [6.304, 6.505, 6.772],
+            borderColor: palette.blue,
+            backgroundColor: 'rgba(47,111,236,0.12)',
+            fill: true,
+            tension: 0.34,
+            pointRadius: 6
+          },
+          {
+            label: 'ALTICE RD',
+            data: [3.378, 3.475, 3.633],
+            borderColor: palette.green,
+            backgroundColor: 'rgba(67,185,127,0.12)',
+            fill: true,
+            tension: 0.34,
+            pointRadius: 6
+          }
+        ]
+      },
+      options: {
+        maintainAspectRatio: false,
+        plugins: {
+          title: { display: true, text: 'Líneas móviles por operador, millones' }
+        },
+        scales: {
+          y: { beginAtZero: false, grid: { color: 'rgba(23,32,51,0.08)' } },
+          x: { grid: { display: false } }
+        }
+      }
+    });
+
+    new Chart(document.getElementById('homeGrowth'), {
+      type: 'line',
+      data: {
+        labels: ['2022', '2023', '2024'],
+        datasets: [
+          {
+            label: 'Claro RD',
+            data: [579, 611, 647],
+            borderColor: palette.blue,
+            backgroundColor: 'rgba(47,111,236,0.12)',
+            fill: true,
+            tension: 0.34,
+            pointRadius: 6
+          },
+          {
+            label: 'ALTICE RD',
+            data: [240, 273, 222],
+            borderColor: palette.green,
+            backgroundColor: 'rgba(67,185,127,0.12)',
+            fill: true,
+            tension: 0.34,
+            pointRadius: 6
+          }
+        ]
+      },
+      options: {
+        maintainAspectRatio: false,
+        plugins: {
+          title: { display: true, text: 'Internet fijo residencial banda ancha, miles' }
+        },
+        scales: {
+          y: { beginAtZero: false, grid: { color: 'rgba(23,32,51,0.08)' } },
           x: { grid: { display: false } }
         }
       }
