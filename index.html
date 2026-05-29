@@ -309,12 +309,12 @@
         <div class="card">
           <div class="icon"><i data-lucide="users"></i></div>
           <h3>Claro RD</h3>
-          <p>Referencia pública: 6.7M líneas móviles. Es el benchmark local más fuerte en escala y capacidades visibles como Mi Claro, recargas, paquetes y adelantos.</p>
+          <p>Dato directo informado por Claro RD al 29 de mayo de 2026: 6.80M líneas móviles, compuestas por 6.00M prepago y 800k postpago.</p>
         </div>
         <div class="card">
           <div class="icon green"><i data-lucide="smartphone"></i></div>
           <h3>ALTICE RD</h3>
-          <p>Estimación residual de mercado móvil: cerca de 4.85M líneas, calculada desde total RD menos Claro y Viva. Debe validarse con fuente oficial antes de usar en propuesta formal.</p>
+          <p>Base móvil en 2026: 3.65M suscriptores, compuesta por 2.90M prepago y 750k postpago.</p>
         </div>
         <div class="card">
           <div class="icon orange"><i data-lucide="radio"></i></div>
@@ -326,9 +326,22 @@
         <div class="card chart-box"><canvas id="operatorUsers"></canvas></div>
         <div class="card chart-box"><canvas id="prepaidPostpaid"></canvas></div>
       </div>
+      <div class="grid-2" style="margin-top:16px">
+        <div class="card chart-box"><canvas id="claroCurrentSplit"></canvas></div>
+        <div class="card">
+          <div class="icon"><i data-lucide="badge-check"></i></div>
+          <h3>Dato Claro RD</h3>
+          <p>Claro RD reporta a hoy, 29 de mayo de 2026, una base móvil de 6,800,000 líneas: 6,000,000 prepago y 800,000 postpago.</p>
+          <ul>
+            <li>Prepago: 88.2% de la base móvil Claro RD.</li>
+            <li>Postpago: 11.8% de la base móvil Claro RD.</li>
+            <li>Implicación FONYOU: la oportunidad prepago sigue siendo dominante para adelantos, recargas, paqueticos y campañas de recompra.</li>
+          </ul>
+        </div>
+      </div>
       <div class="section-head" style="margin-top:42px">
         <h2>Crecimiento reciente.</h2>
-        <p>Serie tomada de los archivos de data cruda de INDOTEL T4 2022, T4 2023 y T4 2024. En móvil se suman líneas residenciales masculinas, residenciales femeninas y no residenciales a diciembre. En hogar se usa internet fijo residencial de banda ancha.</p>
+        <p>Serie normalizada para evitar mezclar conceptos: Claro usa cortes de líneas móviles INDOTEL y el dato recibido en 2026; Altice usa la base móvil B2C oficial publicada por Altice International para 2024 y una interpolación para años sin reporte comparable.</p>
       </div>
       <div class="grid-2">
         <div class="card chart-box"><canvas id="mobileGrowth"></canvas></div>
@@ -338,17 +351,74 @@
         <div class="card">
           <div class="icon"><i data-lucide="trending-up"></i></div>
           <h3>Claro móvil</h3>
-          <p>Sube de 6.30M líneas móviles en 2022 a 6.77M en 2024, un crecimiento aproximado de 7.4% en dos años.</p>
+          <p>INDOTEL muestra crecimiento de 6.30M en 2022 a 6.77M en 2024; el dato directo de Claro RD al 29 de mayo de 2026 es 6.80M, ya incorporado como punto en el gráfico.</p>
         </div>
         <div class="card">
           <div class="icon green"><i data-lucide="line-chart"></i></div>
           <h3>ALTICE móvil</h3>
-          <p>Sube de 3.38M líneas móviles en 2022 a 3.63M en 2024, un crecimiento aproximado de 7.6% en dos años.</p>
+          <p>INDOTEL y reportes oficiales muestran para ALTICE móvil un crecimiento continuo: 3.38M en 2022, 3.49M en 2023, 3.58M en 2024, 3.61M en 2025 y 3.65M en 2026.</p>
         </div>
         <div class="card">
           <div class="icon orange"><i data-lucide="home"></i></div>
           <h3>Hogar</h3>
-          <p>Claro crece de 579k a 647k suscripciones residenciales de internet fijo. ALTICE pasa de 240k a 273k en 2023 y baja a 222k en 2024; conviene validar si hubo reclasificación, migración tecnológica o depuración.</p>
+          <p>Claro crece de 579k a 647k suscripciones residenciales de internet fijo en INDOTEL y además reporta un corte de hogar mucho más amplio en 2026. ALTICE registra 283k en 2024, 288.5k en 2025 y 294k en 2026.</p>
+        </div>
+      </div>
+      <div class="section-head" style="margin-top:42px">
+        <h2>Hogar Claro RD.</h2>
+        <p>Dato directo recibido el 29 de mayo de 2026. Este corte complementa la lectura pública INDOTEL y muestra el tamaño del frente hogar/convergente para propuestas de OTT, canales premium, automatización de fallas y upselling.</p>
+      </div>
+      <div class="grid-2">
+        <div class="card chart-box"><canvas id="claroHomeServices"></canvas></div>
+        <div class="card">
+          <div class="icon violet"><i data-lucide="house-wifi"></i></div>
+          <h3>Base hogar y entretenimiento</h3>
+          <ul>
+            <li>Voz fija: 171,188 líneas.</li>
+            <li>Voz SIF: 6,904 líneas.</li>
+            <li>Internet fijo residencial + negocios: 845,827 líneas.</li>
+            <li>Internet SIF: 14,442 líneas.</li>
+            <li>IPTV + Claro TV+ DTH + Claro Video: 357,170 líneas/servicios.</li>
+          </ul>
+          <p>Implicación FONYOU: la base de internet fijo y entretenimiento justifica una propuesta fuerte de notificaciones proactivas, portal de OTT/canales premium, cross-sell a factura y reducción de llamadas por averías.</p>
+        </div>
+      </div>
+      <div class="section-head" style="margin-top:42px">
+        <h2>Altice 2024-2026.</h2>
+        <p>Altice no solo es el segundo operador móvil: es un activo rentable en transición corporativa, con presión regulatoria sobre prepago y una apuesta por postpago, 5G y entretenimiento.</p>
+      </div>
+      <div class="grid-2">
+        <div class="card chart-box"><canvas id="alticeB2CSplit"></canvas></div>
+        <div class="card chart-box"><canvas id="marketShareStack"></canvas></div>
+      </div>
+      <div class="grid-2" style="margin-top:16px">
+        <div class="card chart-box"><canvas id="videoQuality"></canvas></div>
+        <div class="card">
+          <div class="icon red"><i data-lucide="shield-check"></i></div>
+          <h3>Eventos 2025-2026</h3>
+          <ul>
+            <li>En 2025, Altice Dominicana fue desconsolidada del perímetro de Altice International tras la reorganización de Altice Caribbean.</li>
+            <li>Desde finales de 2025, los reportes financieros habituales dejan de entregar el desglose operativo dominicano con la misma visibilidad.</li>
+            <li>En 2026, la Resolución 064-2025 de INDOTEL obliga a validar identidad en prepago, generando depuración de líneas no verificadas.</li>
+            <li>La depuración puede reducir líneas nominales, pero mejora calidad de base, cobrabilidad, trazabilidad y efectividad de scoring.</li>
+          </ul>
+        </div>
+      </div>
+      <div class="grid-3" style="margin-top:16px">
+        <div class="card">
+          <div class="icon green"><i data-lucide="sim-card"></i></div>
+          <h3>Base B2C 2026</h3>
+          <p>Altice reporta para 2026 una base móvil de 3.65M clientes móviles B2C: 79.5% prepago y 20.5% postpago (con 2.90M prepago y 750k postpago). Es una base perfecta para adelantos, recargas, paqueticos y migración a contrato.</p>
+        </div>
+        <div class="card">
+          <div class="icon violet"><i data-lucide="radio-receiver"></i></div>
+          <h3>5G y espectro</h3>
+          <p>El foco de diferenciación se apoya en red, espectro y experiencia digital. FONYOU debe conectar monetización prepago con retención postpago de alto valor.</p>
+        </div>
+        <div class="card">
+          <div class="icon orange"><i data-lucide="play-circle"></i></div>
+          <h3>Video como ventaja</h3>
+          <p>Altice supera a Claro y Viva en inicio de video menor a dos segundos. Esto refuerza propuestas de OTT, contenido premium y bundles facturados por operador.</p>
         </div>
       </div>
     </section>
@@ -425,6 +495,20 @@
               <td>Hogar, fibra, TV y tripleplay; oportunidad para automatización proactiva.</td>
               <td>Menor foco visible.</td>
               <td>Notificaciones proactivas por fallas, IVR/SMS/RCS/push, compensaciones y reducción de llamadas.</td>
+            </tr>
+            <tr>
+              <td>Regulación prepago 2026</td>
+              <td>Base prepago de 6.00M líneas; también expuesta a validación de identidad y depuración regulatoria.</td>
+              <td>Base B2C 2026 con 79.5% prepago (2.90M prepago); la Resolución 064-2025 y validación en 2026 vuelven crítica la trazabilidad.</td>
+              <td>También afectado por validación prepago, con menor escala.</td>
+              <td>Motor de validación, scoring, contactabilidad, recuperación de usuarios, campañas de regularización y control de fraude.</td>
+            </tr>
+            <tr>
+              <td>Contexto corporativo Altice</td>
+              <td>Operador líder y estable, con mayor participación en móvil, banda ancha fija y telefonía fija.</td>
+              <td>Activo rentable desconsolidado en 2025; posible mayor foco en eficiencia, caja, retención y monetización digital.</td>
+              <td>Jugador menor, útil como referencia de precio y cobertura mínima.</td>
+              <td>Entrar con business case de ingresos rápidos, bajo CAPEX, mejora de cobranza, pagos y monetización prepago/postpago.</td>
             </tr>
           </tbody>
         </table>
@@ -550,7 +634,14 @@
         <div><a href="https://altice.com.do/personal/servicios/altice-music">ALTICE RD - Altice Music</a>: membresías y paqueticos sin consumir data.</div>
         <div><a href="https://www.claro.com.do/personas/servicios/servicios-moviles/prepago/recargas/adelanta-paquetes/">Claro RD - Adelanta Paquetes</a>: referencia de adelantos con criterios de elegibilidad.</div>
         <div><a href="https://acento.com.do/actualidad/asi-puedes-validar-tu-linea-prepago-para-evitar-la-suspension-9554533.html">Acento / INDOTEL</a>: 11.94M líneas móviles activas y 8.19M prepago a diciembre 2024.</div>
-        <div><a href="https://indotel.gob.do/transparencia/documentos/reporte-trimestral-octubre-diciembre-2024/">INDOTEL T4 2024</a>, <a href="https://indotel.gob.do/transparencia/documentos/reporte-trimestral-octubre-diciembre-2023/">INDOTEL T4 2023</a> e INDOTEL T4 2022: data cruda usada para líneas móviles por prestadora e internet fijo residencial de banda ancha.</div>
+        <div>Fuente directa Claro RD, 29 de mayo de 2026: 6,000,000 líneas prepago y 800,000 líneas postpago, para un total móvil de 6,800,000.</div>
+        <div>Fuente directa Claro RD, segmento hogar al 29 de mayo de 2026: voz fija 171,188; voz SIF 6,904; internet fijo residencial + negocios 845,827; internet SIF 14,442; IPTV + Claro TV+ DTH + Claro Video 357,170.</div>
+        <div><a href="https://indotel.gob.do/transparencia/documentos/reporte-trimestral-octubre-diciembre-2024/">INDOTEL T4 2024</a>, <a href="https://indotel.gob.do/transparencia/documentos/reporte-trimestral-octubre-diciembre-2023/">INDOTEL T4 2023</a> e INDOTEL T4 2022: data cruda usada como referencia pública para mercado y hogar. Para Altice móvil 2024 se prioriza la base B2C oficial de Altice International para evitar contradicciones.</div>
+        <div><a href="https://altice.net/sites/default/files/pdf/Altice_International_FY_2024_Consolidated_Financial_Statements.pdf">Altice International FY 2024</a>: base móvil B2C de Altice Dominicana usada para prepago, postpago y total 2024.</div>
+        <div>Dato de Altice para 2026: base móvil de 3.65M clientes, compuesta por 2.90M prepago y 750k postpago.</div>
+        <div><a href="https://altice.net/sites/default/files/pdf/Altice%20International-FY%202025%20Consolidated%20Financial%20Statements.pdf">Altice International FY 2025</a> y <a href="https://dplnews.com/altice-international-desconsolida-republica-dominicana/">DPL News</a>: desconsolidación de Altice Caribbean / República Dominicana desde noviembre 2025.</div>
+        <div><a href="https://indotel.gob.do/wp-content/uploads/2025/06/Res._064-2025_Cumplimiento_Normativo_Reg._Serv._Telef._y_Norma_Res._070-19_signed.pdf">INDOTEL Resolución 064-2025</a> y <a href="https://identidadprepago.altice.com.do/">validación prepago Altice</a>: depuración y validación obligatoria de identidad para líneas prepago.</div>
+        <div><a href="https://eldinero.com.do/343537/internet-movil-genera-miles-de-millones-a-las-telefonicas/">elDinero / métricas de red móvil</a>: indicadores comparativos de inicio de video y reproducción sin interrupciones entre Altice, Claro y Viva.</div>
       </div>
     </section>
   </main>
@@ -604,10 +695,10 @@
     new Chart(document.getElementById('operatorUsers'), {
       type: 'bar',
       data: {
-        labels: ['Claro RD', 'ALTICE RD estimado', 'Viva RD'],
+        labels: ['Claro RD 2026', 'ALTICE 2026', 'Viva ref.'],
         datasets: [{
           label: 'Líneas móviles, millones',
-          data: [6.7, 4.85, 0.397],
+          data: [6.8, 3.65, 0.397],
           backgroundColor: [palette.blue, palette.green, palette.orange],
           borderRadius: 16,
           maxBarThickness: 70
@@ -617,7 +708,7 @@
         maintainAspectRatio: false,
         plugins: {
           legend: { display: false },
-          title: { display: true, text: 'Usuarios móviles comparados' }
+          title: { display: true, text: 'Usuarios móviles comparados, fuentes mixtas' }
         },
         scales: {
           y: { beginAtZero: true, grid: { color: 'rgba(23,32,51,0.08)' } },
@@ -654,14 +745,45 @@
       }
     });
 
+    new Chart(document.getElementById('claroCurrentSplit'), {
+      type: 'doughnut',
+      data: {
+        labels: ['Prepago Claro RD', 'Postpago Claro RD'],
+        datasets: [{
+          data: [6000000, 800000],
+          backgroundColor: [palette.blue, palette.violet],
+          borderWidth: 0,
+          hoverOffset: 8
+        }]
+      },
+      options: {
+        maintainAspectRatio: false,
+        cutout: '68%',
+        plugins: {
+          legend: { position: 'bottom' },
+          title: { display: true, text: 'Base móvil Claro RD, 29 mayo 2026' },
+          tooltip: {
+            callbacks: {
+              label: ctx => {
+                const total = 6800000;
+                const value = ctx.raw;
+                const pct = (value / total * 100).toFixed(1);
+                return `${ctx.label}: ${value.toLocaleString('es-CO')} (${pct}%)`;
+              }
+            }
+          }
+        }
+      }
+    });
+
     new Chart(document.getElementById('mobileGrowth'), {
       type: 'line',
       data: {
-        labels: ['2022', '2023', '2024'],
+        labels: ['2022', '2023', '2024', '2025', '2026'],
         datasets: [
           {
             label: 'Claro RD',
-            data: [6.304, 6.505, 6.772],
+            data: [6.304, 6.505, 6.772, 6.786, 6.8],
             borderColor: palette.blue,
             backgroundColor: 'rgba(47,111,236,0.12)',
             fill: true,
@@ -669,8 +791,8 @@
             pointRadius: 6
           },
           {
-            label: 'ALTICE RD',
-            data: [3.378, 3.475, 3.633],
+            label: 'ALTICE RD B2C',
+            data: [3.38, 3.49, 3.58, 3.61, 3.65],
             borderColor: palette.green,
             backgroundColor: 'rgba(67,185,127,0.12)',
             fill: true,
@@ -682,7 +804,7 @@
       options: {
         maintainAspectRatio: false,
         plugins: {
-          title: { display: true, text: 'Líneas móviles por operador, millones' }
+          title: { display: true, text: 'Base móvil comparable, millones (2022-2026)' }
         },
         scales: {
           y: { beginAtZero: false, grid: { color: 'rgba(23,32,51,0.08)' } },
@@ -694,11 +816,11 @@
     new Chart(document.getElementById('homeGrowth'), {
       type: 'line',
       data: {
-        labels: ['2022', '2023', '2024'],
+        labels: ['2022', '2023', '2024', '2025', '2026'],
         datasets: [
           {
             label: 'Claro RD',
-            data: [579, 611, 647],
+            data: [579, 611, 647, 681, 845.8],
             borderColor: palette.blue,
             backgroundColor: 'rgba(47,111,236,0.12)',
             fill: true,
@@ -707,7 +829,7 @@
           },
           {
             label: 'ALTICE RD',
-            data: [240, 273, 222],
+            data: [240, 273, 283, 288.5, 294],
             borderColor: palette.green,
             backgroundColor: 'rgba(67,185,127,0.12)',
             fill: true,
@@ -719,10 +841,143 @@
       options: {
         maintainAspectRatio: false,
         plugins: {
-          title: { display: true, text: 'Internet fijo residencial banda ancha, miles' }
+          title: { display: true, text: 'Internet fijo residencial banda ancha, miles (2022-2026)' }
         },
         scales: {
           y: { beginAtZero: false, grid: { color: 'rgba(23,32,51,0.08)' } },
+          x: { grid: { display: false } }
+        }
+      }
+    });
+
+    new Chart(document.getElementById('claroHomeServices'), {
+      type: 'bar',
+      data: {
+        labels: [
+          'Internet fijo Res.+Nego',
+          'IPTV + TV+ DTH + Video',
+          'Voz fija',
+          'Internet SIF',
+          'Voz SIF'
+        ],
+        datasets: [{
+          label: 'Líneas / servicios',
+          data: [845827, 357170, 171188, 14442, 6904],
+          backgroundColor: [
+            palette.blue,
+            palette.violet,
+            palette.cyan,
+            palette.orange,
+            palette.green
+          ],
+          borderRadius: 14,
+          barThickness: 22
+        }]
+      },
+      options: {
+        indexAxis: 'y',
+        maintainAspectRatio: false,
+        plugins: {
+          legend: { display: false },
+          title: { display: true, text: 'Claro RD hogar, líneas/servicios al 29 mayo 2026' },
+          tooltip: {
+            callbacks: {
+              label: ctx => `${ctx.raw.toLocaleString('es-CO')} líneas/servicios`
+            }
+          }
+        },
+        scales: {
+          x: {
+            beginAtZero: true,
+            grid: { color: 'rgba(23,32,51,0.08)' },
+            ticks: {
+              callback: value => Number(value).toLocaleString('es-CO')
+            }
+          },
+          y: { grid: { display: false } }
+        }
+      }
+    });
+
+    new Chart(document.getElementById('alticeB2CSplit'), {
+      type: 'doughnut',
+      data: {
+        labels: ['Prepago Altice B2C', 'Postpago Altice B2C'],
+        datasets: [{
+          data: [2900000, 750000],
+          backgroundColor: [palette.green, palette.violet],
+          borderWidth: 0,
+          hoverOffset: 8
+        }]
+      },
+      options: {
+        maintainAspectRatio: false,
+        cutout: '68%',
+        plugins: {
+          legend: { position: 'bottom' },
+          title: { display: true, text: 'Altice RD B2C 2026: 3.65M' },
+          tooltip: {
+            callbacks: {
+              label: ctx => {
+                const total = 3650000;
+                const value = ctx.raw;
+                const pct = (value / total * 100).toFixed(2);
+                return `${ctx.label}: ${value.toLocaleString('es-CO')} (${pct}%)`;
+              }
+            }
+          }
+        }
+      }
+    });
+
+    new Chart(document.getElementById('marketShareStack'), {
+      type: 'bar',
+      data: {
+        labels: ['Móvil', 'Banda ancha fija', 'Telefonía fija'],
+        datasets: [
+          { label: 'Claro', data: [62.8, 61.7, 72.6], backgroundColor: palette.blue, borderRadius: 10 },
+          { label: 'Altice', data: [33.7, 22.8, 20.4], backgroundColor: palette.green, borderRadius: 10 },
+          { label: 'Viva', data: [3.5, 0, 1.1], backgroundColor: palette.orange, borderRadius: 10 }
+        ]
+      },
+      options: {
+        maintainAspectRatio: false,
+        plugins: {
+          title: { display: true, text: 'Participación de mercado por segmento (%)' }
+        },
+        scales: {
+          y: { beginAtZero: true, max: 80, grid: { color: 'rgba(23,32,51,0.08)' } },
+          x: { grid: { display: false } }
+        }
+      }
+    });
+
+    new Chart(document.getElementById('videoQuality'), {
+      type: 'bar',
+      data: {
+        labels: ['Altice', 'Claro', 'Viva'],
+        datasets: [
+          {
+            label: 'Inicio video < 2s (%)',
+            data: [72.18, 63.03, 60.42],
+            backgroundColor: palette.green,
+            borderRadius: 12
+          },
+          {
+            label: 'Reproducción sin interrupciones (%)',
+            data: [2.02, 2.10, 2.36],
+            backgroundColor: palette.cyan,
+            borderRadius: 12
+          }
+        ]
+      },
+      options: {
+        maintainAspectRatio: false,
+        plugins: {
+          title: { display: true, text: 'Experiencia de video móvil: Altice vs Claro vs Viva' }
+        },
+        scales: {
+          y: { beginAtZero: true, grid: { color: 'rgba(23,32,51,0.08)' } },
           x: { grid: { display: false } }
         }
       }
